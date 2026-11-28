@@ -10,14 +10,14 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Supriya-Ranjan/Websocket-.git"
+    "url": "git+https://github.com/Supriya-Ranjan/Chat-app.git"
   },
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/Supriya-Ranjan/Websocket-/issues"
+    "url": "https://github.com/Supriya-Ranjan/Chat-app/issues"
   },
-  "homepage": "https://github.com/Supriya-Ranjan/Websocket-#readme",
+  "homepage": "https://github.com/Supriya-Ranjan/Chat-app#readme",
   "description": "",
   "dependencies": {
     "express": "^5.2.1",

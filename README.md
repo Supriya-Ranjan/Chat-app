@@ -2,6 +2,8 @@
 
 A real-time chat application built with **Express** and **Socket.IO**. Open it in multiple tabs or browsers, pick a handle, and chat instantly over WebSockets, with live "is typing" feedback.
 
+Live link:- https://chat-app-r45e.onrender.com
+
 ## Features
 
 - Real-time messaging over WebSockets (Socket.IO)
